@@ -36,9 +36,11 @@ Get enough gear and start killing the Ender Dragons and Wardens each kill of one
 
 <li>"/team permission (add/remove) (permission)"</li>
 
-
+<li>"/team name (name) (changing names)</li>
 
 </ul>
+
+Team Permissions for Managers:**INVITE**(*inviting other players*) **RELATIONS**(*adding & removing allies*) **KICK**(*kicking players inside team*) **WARPS**(*adding warps for all members to access*) **HOME**(*adding team home*) **PVP**(*enable/disable pvp between team members*)
 
 <h2>What are the commands for Team Members?</h2>
 
@@ -51,14 +53,8 @@ Get enough gear and start killing the Ender Dragons and Wardens each kill of one
 
 <li>"/team list"</li>
 
-<li>"allychat (or /ac) only if your teams have allies,"</li>
-  
+<li>"/allychat (or /ac) only if your teams have allies,"</li>
+
 </ul>
 
 these commands mainly is used by players who are in a team or own a team, 
-
-Create your own team now! at <a href="https://my-net.asia/server">My-Smp-Server-IP-Click Me</a>
-
-Join our discord server! <a href="https://discord.gg/xgVPKyqwV">My-Smp-Discord-Server-Click Me</a>
-
-My Asia FAQ <a href="https://my-net.asia/faq">My-Asia-FAQ-Click Me</a>
